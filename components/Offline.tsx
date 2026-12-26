@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { site } from "@/lib/site";
 import Frame from "@/components/Frame";
 import Logo from "@/components/Logo";
@@ -16,9 +15,6 @@ export default function Offline() {
         <p className="intro reveal" style={{ "--d": "0.7s" } as React.CSSProperties}>
           {site.description}
         </p>
-        <Link href="/vendors" className="button-line reveal" style={{ "--d": "0.85s" } as React.CSSProperties}>
-          Vendor sign up
-        </Link>
       </main>
     </Frame>
   );

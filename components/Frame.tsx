@@ -1,19 +1,12 @@
-import Link from "next/link";
 import { site } from "@/lib/site";
 import ThemeToggle from "@/components/ThemeToggle";
 
 // The thin top and bottom bars shared by every page.
-export default function Frame({ children, home = true }: { children: React.ReactNode; home?: boolean }) {
+export default function Frame({ children }: { children: React.ReactNode }) {
   return (
     <div className="page">
       <header className="bar bar-top reveal" style={{ "--d": "0.9s" } as React.CSSProperties}>
-        {home ? (
-          <p className="label">{site.status}</p>
-        ) : (
-          <Link className="label link-ink" href="/">
-            Offline
-          </Link>
-        )}
+        <p className="label">{site.status}</p>
         <p className="label">{site.location}</p>
       </header>
 
