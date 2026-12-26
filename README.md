@@ -1,0 +1,30 @@
+# Offline — coming soon
+
+The coming soon website for Offline. Built with Next.js 15 (App Router) and Tailwind CSS 4.
+
+## Run it on your computer
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+## Put it online with Vercel
+
+1. Upload this folder to a GitHub repository.
+2. In Vercel, choose **Add New → Project** and import that repository. Vercel detects Next.js by itself; keep the default settings.
+3. Once you connect a domain, add an **Environment Variable** `NEXT_PUBLIC_SITE_URL` with it, for example `https://offline.ae`.
+4. Press **Deploy**.
+
+## Where things are
+
+- `lib/site.ts` — all the words on the page, the Instagram link and the site address.
+- `components/Offline.tsx` — the page layout.
+- `components/ThemeToggle.tsx` — the light and dark mode switch.
+- `public/brand/` — the original Offline logo files (navy for light mode, inverted for dark mode).
+- `app/globals.css` — colours (navy `#1D2B4F`, sand `#EFE9DF`), type and the fade-in.
+- `app/icon.png`, `app/favicon.ico`, `app/apple-icon.png`, `app/opengraph-image.png` — favicon, phone icon and link preview image, made from the Offline logo files.
+
+Light and dark mode follow the visitor's device until they press the switch; their choice is remembered. The only movement is a soft fade-in on load, which turns off for visitors who ask their device for less motion.
