@@ -1,7 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Instrument_Serif } from "next/font/google";
+import { Inter, Instrument_Serif, Unbounded } from "next/font/google";
 import { site } from "@/lib/site";
 import "./globals.css";
+
+const unbounded = Unbounded({
+  subsets: ["latin"],
+  weight: "700",
+  variable: "--font-unbounded",
+  display: "swap",
+});
 
 const instrument = Instrument_Serif({
   subsets: ["latin"],
@@ -78,7 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="en"
       data-theme="light"
       suppressHydrationWarning
-      className={`${instrument.variable} ${inter.variable}`}
+      className={`${unbounded.variable} ${instrument.variable} ${inter.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />

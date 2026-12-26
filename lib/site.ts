@@ -6,6 +6,9 @@ export const site = {
   status: "Coming Soon",
   location: "United Arab Emirates",
   instagramUrl: "https://www.instagram.com/offlineuae/",
+  // The Google Apps Script web app that saves vendor sign ups to the "Offline - Vendor Sign Ups" sheet.
+  // Paste the web app URL here, or set VENDOR_SHEET_URL in Vercel.
+  vendorSheetUrl: process.env.VENDOR_SHEET_URL || "",
   // Used for canonical links, Open Graph and the sitemap once a domain is connected.
   url:
     process.env.NEXT_PUBLIC_SITE_URL ||
